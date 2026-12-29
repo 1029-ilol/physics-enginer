@@ -2,6 +2,13 @@
 name = "guc_physics"
 version = "0.1.0"
 edition = "2021"
+description = "Small 2D physics engine without dependencies, for Rust and WebAssembly"
+license = "Unlicense"
+repository = "https://github.com/1029-ilol/physics-enginer"
+readme = "README.md"
+keywords = ["physics", "2d", "wasm", "game", "collision"]
+categories = ["game-development", "simulation", "wasm"]
+exclude = ["web/physics.wasm", "start.command"]
 [lib]
 crate-type = ["cdylib", "rlib"]
 [profile.release]
